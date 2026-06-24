@@ -1,0 +1,1 @@
+# Trabalho-de-SO-usando-Python-Banco-MongoDB.
